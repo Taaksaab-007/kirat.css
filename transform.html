@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about css transform</title>
+    <style>
+        .boxes{
+            border: 2px solid blue;
+            height: 54vh;
+            margin: 54px;
+            display: flex;
+            justify-content: center;
+            align-items: center ;
+           
+            
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+        }
+        .box{
+            height: 64px;
+            width: 64px;
+            border-radius: 10px;
+            border: 2px solid black;
+            transform: rotate(0deg);
+            transition: transform 4.5s ease-in-out 0.1s;
+            /* transform: scale(1.4); */
+            /* transform: skew(34deg); */
+            /* transform: translate(400%) scale(6.4); */
+            /* transform: translate(40em); */
+            /* transform-origin: 100% 300%; */
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .box:hover{
+            transform: rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box"> box</div>
+    </div>
+</body>
+</html>

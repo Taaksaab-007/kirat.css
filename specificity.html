@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about specificty</title>
+    <style>
+        /* specificity is 1 */
+        h1{
+            color: aqua;
+        }
+        /* specificity of class selsctor 10 */
+        .one{
+            color: blue;
+        }
+        .two{
+            color: chartreuse !important;
+        }
+        /* specificity of id selctor is 100 */
+        /* specificity of inline style is 1000 */
+
+
+
+        
+
+    </style>
+</head>
+<body>
+    <h1>
+        <p class="one">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem quae aperiam quasi accusamus vel consequuntur!</p>
+    </h1>
+    <h1>
+        <p  style="color: blueviolet;" class="two">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem quae aperiam quasi accusamus vel consequuntur!</p>
+    </h1>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more in css selectors</title>
+    <style>
+        *{
+        font-weight:bolder;
+        }
+        .boxes::first-line {
+            color: aqua;
+        }
+        .boxes :nth-child(odd){
+            color: blue ;
+        }
+        .boxes::before{
+            content: "hello" ;
+        }
+        .boxes::after{
+            content: "hello" ;
+        }
+        ::selection{
+            color: rgb(157, 34, 34);
+            background-color: chartreuse;
+        }
+        .box::first-letter{
+            color: brown;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            /* font-size: 24px; */
+            font-weight: 300p;
+        }
+        input::placeholder{
+            color: blueviolet;
+
+            background-color: black;
+        }
+        .boxes:nth-last-child(){
+            color: chocolate;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box"> i am a good boy</div>
+        <div class="box"> i am a good boy</div>
+        <div class="box"> i am a good boy</div>
+        <label for="one"> name</label>
+        <input type="text" placeholder="enter your name" id="one" maxlength="6"><br>
+    </div>
+</body>
+
+</html>

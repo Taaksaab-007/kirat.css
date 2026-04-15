@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 8</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            background-color: blue;
+            width: 50vw;
+            height: 60vh;
+            position: relative;
+            text-align: center;
+        
+        }
+        .box{
+            background-color: red;
+            width: 6vw;
+            height: 13vh;
+            position: absolute;
+            text-align: center;
+            bottom: 0px;
+            left: 0px;
+            border-radius: 70px;
+           animation: kirat 0.5s  linear infinite, guri 0.5s ease-in-out infinite alternate   ;
+        }
+        @keyframes kirat {
+          from{
+left: 0%;
+          }
+          to{
+left: 100%;
+          }
+        }
+@keyframes guri {
+    from{
+        bottom: 0%;
+    }
+    to{
+        bottom: 100%;
+    }
+    
+}
+    </style>
+</head>
+<body>
+    <div class="container">hlkh
+        <div class="box"> box </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about varaibles</title>
+    <style>
+        :root{
+            --color:orange;
+            --secolor:purple;
+            --defpad:25px;
+            ----background:red;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .one{
+            background-color: var(--color,blue );
+        }
+        .para{
+            background-color:var(--secolor,black);
+            padding: var(--defpad);
+            background-color: var(----background);
+        }
+    </style>
+
+</head>
+<body>
+    <div> 
+        <ol class="one">
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+        </ol>
+    </div>
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem, vitae assumenda sapiente consequuntur voluptas odit placeat, labore enim tempore soluta, dicta officiis eum illum cum ducimus natus expedita porro in nobis exercitationem. Quaerat ducimus ipsum labore quisquam molestias neque unde numquam sint. Illo, nisi cum.</p>
+</body>
+</html>

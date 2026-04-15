@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about display property</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .one{
+            border: 2px dashed red;
+            padding: 40px;
+            margin:45px ;
+            /* display: none; */
+            display: inline-block;
+            /* visibility:hidden; */
+        }
+        .two{
+            border: 2px dashed red;
+            padding: 45px;
+            margin: 50px;
+            display:flex;
+            justify-content:flex-end;
+        }
+        .three{
+            border: 2px dashed red;
+            padding: 45px;
+            margin: 50px;
+            display:grid;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="one">my name is gurkirat</div>
+    <span class="two">my father name amrik singh</span>
+    <div class="three">
+        i am a good boy
+    </div>
+</body>
+</html>

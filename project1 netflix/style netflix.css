@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+}
+body{
+    background-color: black;
+   
+}
+.main{
+     background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/a09bb938-2d90-42ae-986e-5a3e4abf9e77/8eb1e781-3494-4aa4-9405-268ca6473e4c/IN-en-20231113-popsignuptwoweeks-perspective_alpha_website_small.jpg);
+    background-position: center center;
+    background-size: max(1800px, 100vw);
+    background-repeat: no-repeat;
+    height: 844px;
+    position: relative;
+}
+.main .box{
+    height: 844px;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0px;
+    background-color: black;
+   
+}
+nav{
+    max-width: 60vw;
+    margin: auto;
+    display: flex ;
+    justify-content:space-between;
+    align-items: center;
+    height: 62px;
+}
+.main .image{
+    width: 173px;
+    position:relative;
+    top: 30px;
+    z-index: 2;
+    }
+    nav button{
+        position:relative;
+        top: 20px;
+        z-index: 2;
+    }
+   .hero{
+    height: calc(100% - 62px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    font-family: 'Martal Sans', sans-serif; 
+    gap: 23px;
+    padding:0 30px;
+   }
+   
+   .hero> :nth-child(1){
+    font-size: 48px;
+    font-weight: 900;    
+   text-align: center;
+   }
+   .hero> :nth-child(2){
+    font-size: 30px;
+    font-weight: 400 ;
+text-align: center;
+   }
+   .hero> :nth-child(3){
+    font-size: 25px;
+    font-weight: 400 ;
+    text-align: center;
+   }
+ 
+    
+   
+   .btn{
+    font-family: 'Poppins',sans-serif ;
+    padding:9px 23px 11px 20px;
+    cursor: pointer;
+    color: white;
+    background-color: rgba(248, 234, 243, 0.011);
+    font-weight: bold;
+    border: 1px solid white;
+    border-radius: 4px;
+    
+   }
+   .first{
+    display: flex;
+    gap: 23px;
+    justify-content: center;
+    align-items: center;
+   }
+
+   .light-red{
+    background-color: red;
+    font-size: 17px;
+    font-weight: bolder;
+    padding: 7px 15px;
+    
+    color: white;
+    border-radius: 4px;
+    border: 1px solid red;
+   }
+   .dark-red{
+    background-color: red;
+    font-size: 30px;
+    font-weight: 600;
+    padding: 17px 16px;
+    color: white;
+    border-radius: 8px;
+    border: 1px solid red;
+}
+.main input
+{
+    font-size: 17px;
+    font-weight: 700;
+    padding: 22px 100px 24px 24px;
+    background-color: rgba(23, 23,23, 0.8);
+    color: white    ;
+    border-radius: 4px;
+   border: 1px solid white;
+}
+
+   
+   .separation{
+    height: 10px;
+    background-color: rgb(53, 51, 51);
+    position: relative;
+    z-index: 1;
+   }
+   section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 60vw;
+    height: 80vh;
+    margin: auto;
+   }
+   .secimage{
+    position: relative;
+   }
+   .secimage img{
+    width: 554px;
+    position: relative;
+    z-index: 10;
+    
+   }
+   .secimage video{
+    position: absolute;
+    top: 58px;
+    right: 102px;
+    width: 364px;
+   }
+   section> div :nth-child(1){
+    font-weight: 900;
+    font-size: 48px;
+   }
+   section> div :nth-child(2){
+    font-weight: 400;
+    font-size: 24px;
+   }
+   .faq{
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+    height: 90vh;
+   
+   }
+   .faq svg{
+    filter:invert(10);
+   }
+   .faq h2{
+    font-weight: 900;
+    font-size: 48px;
+   }
+   .kirat:hover{
+    background-color: darkgray;
+   }
+   .kirat{
+
+    display: flex;
+    background-color: rgba(88, 87, 87, 0.842);
+    justify-content: space-between;
+    align-content: center;
+    width: 60vw;
+    margin:27px 400px;
+    padding: 22px;
+    font-weight: 600;
+    font-size: 24;
+    font-family: 'Poppins',sans-serif ;
+   }
+   footer{
+    color: white;
+    width: 60vw;
+    margin: auto;
+    padding: 34px;
+    
+   }
+
+   footer .guri{
+
+
+   
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    margin-top: 34px;
+}
+.footer a{
+    color: white;
+    font-size: 14px;
+}
+.footer-item{
+       gap:23px;
+    display: flex;
+    flex-direction: column;
+   }
+   @media screen and (max-width:1300px) {
+             
+    .main input{
+        padding: 9px 5px 20px 30px;
+    }
+    .first{
+        flex-direction: column ;
+    }
+    .main{
+        height: 555px;
+    }
+    .main .box{
+        height: 555px;}
+    section{
+        flex-wrap: wrap;
+        height: 62vh;
+    }
+    .hero> :nth-child(1){
+
+        font-size: 32px;
+        font-weight: 800; 
+    }
+    .hero> :nth-child(2){
+
+        font-size: 18px;
+        font-weight: 400;
+    }
+    .hero> :nth-child(3){
+
+        font-size: 18px;
+        font-weight: 400;
+    }
+    .kirat{
+        margin:13px 35px ;
+        font-size: 12px;
+        padding: 10px;
+    }
+    .secimage video{
+        width: 173px;
+        left: 48px;
+        top: 31px;
+    }
+    
+    .secimage img{
+    width: 265px; 
+    }
+    section> div :nth-child(1){
+        font-size: 22px;
+    }
+    section> div :nth-child(2){
+        font-size: 11px;
+    }
+    
+    .faq h2{
+        font-size: 19px;
+        
+    }
+nav{
+    max-width: 95vw;
+}
+.main .image{
+    width: 118px;
+    top: 15px;
+}
+.btn{
+    padding: 6px 4px 5px 6px;
+}
+.light-red{
+    font-weight: 200;
+    padding: 4x 10px;
+}
+.dark-red{
+    font-weight: 500;
+    font-size: 22px;
+}
+.footer-item{
+    gap: 25px;
+}
+.footer{
+    grid-template-columns: 1fr 1fr;
+}
+
+   }

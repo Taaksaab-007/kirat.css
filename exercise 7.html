@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 7</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --backsky: rgb(27, 183, 245);
+            --backgreen: rgb(33, 160, 33);
+        }
+
+      
+        
+        .image {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 135px 68px 134px;
+        }
+
+        .classes {
+            display: flex;
+            gap: 50px;
+        }
+
+        .class select {
+            color: rgb(67, 59, 59);
+            /* font-size:15px; */
+            /* text-decoration: none; */
+            border-color: white;
+            font-weight: lighter;
+        }
+
+        .image img {
+            width: 150px;
+        }
+
+        .tiger {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+
+        .main {
+            width: 60vw;
+            display: flex;
+            align-items: flex-end;
+            justify-content: left;
+            gap: 5px;
+            margin: 30px;
+        }
+
+        .img {
+            background-color: #fff000;
+            border-radius: 5px;
+            width: 4vw;
+            height: 8vh;
+            font-size: larger;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+
+            /* margin: 40px 150px;/  */
+
+        }
+
+        .one {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .subject {
+            width: 60vw;
+            height: 20vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 25px;
+            margin-top: 20px;
+
+        }
+
+        .download {
+
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .grid {
+            width: 300px;
+            height: 150px;
+            background-color: rgb(246, 239, 239);
+            padding-top: 30px;
+            font-family: sans-serif;
+        }
+
+        .skyblue {
+            background-color: var(--backsky);
+            border-radius: 5px;
+            font-size: medium;
+            text-decoration: none;
+            width: 130px;
+            padding-top: 7px;
+            color: white;
+        }
+
+        .green {
+            background-color: var(--backgreen);
+            border-radius: 5px;
+            color: white;
+            text-decoration: none;
+            font-size: medium;
+            width: 130px;
+            padding-top: 7px;
+            height: 30px;
+
+        }
+
+        .c1 {
+            height: 50%;
+            font-weight: 400;
+        }
+
+        .c1 p {
+            font-size: 1em;
+        }
+
+        .ultra {
+            text-align: center;
+        }
+
+        .edit {
+            font-size: 40px;
+            padding-bottom: 20px;
+        }
+
+        .window {
+            font-size: 20px;
+        }
+
+        .button {
+
+            margin-top: 40px;
+        }
+
+        .button a {
+            background-color: rgb(20, 181, 245);
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 15px;
+        }
+
+        .small {
+            gap: 0px;
+            color: rgb(72, 70, 70);
+            /* align-items: end;     */
+            margin-bottom: 23px;
+        }
+        @media  screen and (max-width:900px) {
+            .subject{
+                grid-template-columns: 1fr;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div>
+                <div class="image"> <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Dark-logo.png"
+                        alt=""></div>
+            </div>
+            <div class="classes">
+                <div class="class"> <select name="product">
+                        <option>Product</option>
+                    </select></div>
+                <div class="class"> <select name="product">
+                        <option>Pricing</option>
+                    </select></div>
+                <div class="class"> <select name="product">
+                        <option>Resources</option>
+                    </select></div>
+                <div class="class"> <select name="product">
+                        <option>About us</option>
+                    </select></div>
+                <div class="class"><img src="ultraedit image.png" alt=""></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="ultra">
+            <div class="edit">Download <b>UltraEdit</b> for windows
+                <img src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png" alt="">
+            </div>
+            <div class="window">
+                Download and try UltraEdit before you buy it! This download includes the full Windows <br> version of
+                the text editor.
+            </div>
+            <div class="button">
+                <a href="Google.com">Download Mac or Linux version</a>
+            </div>
+        </div>
+        <section class="tiger">
+            <div class="main">
+                <div class="img">
+                    UE
+                </div>
+                <div class="one">
+                    Download UltraEdit
+                </div>
+                <div class="small">
+                    v2023.1(released 08/16/2023) | Hotfix
+                </div>
+            </div>
+            <div class="subject">
+
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> English</h3>
+                        <p>English</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> Deutsch</h3>
+                        <p>German</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> Italian</h3>
+                        <p>Italian</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> Español</h3>
+                        <p>Spanish</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> français</h3>
+                        <p>French</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> Português brasileiro</h3>
+                        <p>Brazilian Portuguese</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> 日本</h3>
+                        <p>Japnese</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3>한국어</h3>
+                        <p>Korean</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> 中国</h3>
+                        <p>Chinese</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+                <div class="grid ">
+                    <div class="c1">
+                        <h3> 中國</h3>
+                        <p>Traditional Chinese</p>
+                    </div>
+                    <div class="download">
+                        <a href="ue_english.exe" class="skyblue"> Download 32-bit</a>
+                        <a href="ue_english.exe" class="green">Download 62-bit</a>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

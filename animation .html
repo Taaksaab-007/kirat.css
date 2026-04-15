@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation property</title>
+    <style>
+        body{
+            animation: kirat 6s ease-in 1s infinite;
+        }
+        .container{
+            width: 40vw;
+            height: 40vh;
+            background-color: aqua;
+        }
+        .box{
+            width: 5vw;
+            height: 10vh;
+            background-color: red;
+            animation-play-state:paused;
+            animation: guri 10s ease-in 1.5s infinite reverse forwards,
+            kirat 3s ease-in-out infinite;
+        }
+
+        @keyframes guri {
+            from{
+                /* background-color: blue; */
+                /* transform: rotate(185deg); */
+            }
+            to{
+                background-color: black;
+                
+                transform: translate(200vh);
+            }
+        }
+        @keyframes kirat {
+            0%{
+                transform: rotate(100deg);
+            }
+            
+        
+            20%{
+                transform: rotate(200deg);
+            }
+            
+        
+            50%{
+                transform: rotate(220deg);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            box
+        </div>
+    </div>
+</body>
+</html>
